@@ -1,6 +1,6 @@
 # Network Redundancy
 
-We've been provided a bunch of equipment for this course. The main point is to introduce redundancy by having copies of the VyOS switches and Ubuntu Web servers. We are using a few different networks in this course, as well. Below is the current structure.
+We've been provided a bunch of equipment for this course. The main point is to introduce redundancy by having copies of the VyOS switches and CentOS Web servers. We are using a few different networks in this course, as well. Below is the current structure.
 
 ![image](https://user-images.githubusercontent.com/71024428/224238922-863852a2-1279-4ea4-b2e7-662631ef70f3.png)
 
@@ -50,3 +50,14 @@ set high-availability vrrp group LAN address 10.0.5.1/24
 commit
 save
 ```
+
+## CentOS
+
+Once you have any network assignments, it's best to use `nmtui` for this process.
+
+## Single User Hack
+
+Don't know the password to your Debian based machine? The base configs can be fixed by following [this page here.](https://github.com/Tis-arch/SEC335/wiki/Quick-Single-User-Hack:-Debian)
+
+## Google-Based 2FA
+
