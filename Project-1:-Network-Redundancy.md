@@ -55,9 +55,35 @@ save
 
 Once you have any network assignments, it's best to use `nmtui` for this process.
 
+To install Apache to run the web server, run the following
+
+```
+sudo yum update
+yum install httpd
+systemctl start httpd
+systemctl enable httpd.service
+firewall-cmd --add-service=http --permanent
+firewall-cmd --reload
+```
+
 ## Single User Hack
 
 Don't know the password to your Debian based machine? The base configs can be fixed by following [this page here.](https://github.com/Tis-arch/SEC335/wiki/Quick-Single-User-Hack:-Debian)
 
 ## Google-Based 2FA
 
+On the web servers, run the following.
+
+```
+sudo yum search epel
+sudo yum install epel-release
+sudo yum install google-authenticator qrencode-libs
+yum install google-authenticator
+google-authenticator
+```
+
+Take the secret key and information, such as root@localhost.localdomain, and put it into Authenticator on your phone.
+
+## Reflection
+
+This lab was decently easy, with a bunch of setup. My only problem was journaling, I wasn't too quick on that.
