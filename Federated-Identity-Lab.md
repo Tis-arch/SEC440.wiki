@@ -22,3 +22,9 @@ We'll also need to customize the Flask app so it works properly. Firstly, we sha
 ![image](https://user-images.githubusercontent.com/71024428/230802984-264fdaa5-a3c5-4092-9742-56add9c8aaaa.png)
 
 Next, we need to create the app. In a file called webapp.py, we can use [this](https://requests-oauthlib.readthedocs.io/en/latest/examples/real_world_example.html#real-example) as a good base.
+
+That file we created earlier, the json with the secrets, is so the secrets won't be in this uploaded web app. We can import the variables from creds.json with the following.
+![image](https://user-images.githubusercontent.com/71024428/230806170-44c57cff-bb06-4390-8ad7-11d43c1198a4.png)
+And at the bottom block, we change the code around a bit to use SSL.
+![image](https://user-images.githubusercontent.com/71024428/230807094-fe85b6af-b8b3-4776-b7e9-b912d044692a.png)
+
