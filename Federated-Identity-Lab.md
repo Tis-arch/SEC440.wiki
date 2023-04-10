@@ -18,5 +18,7 @@ sudo apt install python3.10-venv
 pip3 install virtualenvwrapper
 ```
 
-We'll also need to customize the Flask app so it works properly. 
+We'll also need to customize the Flask app so it works properly. Firstly, we shall make this so we can navigate to the web app properly.
 ![image](https://user-images.githubusercontent.com/71024428/230802984-264fdaa5-a3c5-4092-9742-56add9c8aaaa.png)
+
+Next, we need to create the app. In a file called webapp.py, we can use [this](https://requests-oauthlib.readthedocs.io/en/latest/examples/real_world_example.html#real-example) as a good base.
