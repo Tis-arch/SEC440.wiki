@@ -34,4 +34,6 @@ And at the bottom block, we change the code around a bit to use SSL.
 
 All of these together make a functional and secure OAuth App (as long as we open ports.) This is what everything should look like once you activate the virtual environment and run the app through Python.
 
+![image](https://user-images.githubusercontent.com/71024428/234962023-80bb0bc1-baaf-45c1-9876-cfd3c47caaf7.png)
+
 
